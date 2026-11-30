@@ -1,0 +1,33 @@
+---
+id: "prog:vojtas-main-conjecture-on-height-inequalities-in-diophan"
+type: program
+slug: "vojtas-main-conjecture-on-height-inequalities-in-diophan"
+title: "Vojtas Main Conjecture on Height Inequalities in Diophantine Approximation"
+category: "Number theory & arithmetic geometry"
+discipline: "Mathematics"
+status: "live"
+url: "https://agi.alignment.id/p/vojtas-main-conjecture-on-height-inequalities-in-diophan/"
+repo: "https://github.com/AIignment/agiathome"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+tags:
+  - agihome/program
+  - agihome/discipline/formal
+  - agihome/status/live
+---
+
+# Vojtas Main Conjecture on Height Inequalities in Diophantine Approximation
+
+Sector: [[disciplines/formal|Mathematics]] · [Open on AGI@home](https://agi.alignment.id/p/vojtas-main-conjecture-on-height-inequalities-in-diophan/)
+
+Let k be a number field, X a smooth projective variety over k, K_X a canonical divisor, A an ample divisor, D an effective simple normal-crossings divisor, and S a finite set of places containing the archimedean places. Prove that for every epsilon > 0 there are a proper Zariski-closed subset Z of X and a constant C such that m_{D,S}(P)+h_{K_X}(P) < epsilon h_A(P)+C for every P in X(k) outside Z.
+
+> Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.
+
+## Steps
+
+- [[programs/vojtas-main-conjecture-on-height-inequalities-in-diophan/pm-058-formalize|Formalize Vojtas Main Conjecture on Height Inequalities in Diophantine Approximation in Lean 4]] `verifying` · w20
+- [[programs/vojtas-main-conjecture-on-height-inequalities-in-diophan/pm-058-frontier|Map barriers, subcases & attack frontier for Vojtas Main Conjecture on Height Inequalities in Diophantine Approximation]] `open` · w30
+
+<!-- agihome:end -->
+
+## Notes
