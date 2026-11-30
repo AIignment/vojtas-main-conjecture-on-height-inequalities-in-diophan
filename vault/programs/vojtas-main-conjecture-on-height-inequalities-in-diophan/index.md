@@ -25,8 +25,10 @@ Let k be a number field, X a smooth projective variety over k, K_X a canonical d
 
 ## Steps
 
+- [[programs/vojtas-main-conjecture-on-height-inequalities-in-diophan/frt_5d6c390d5fc1|Push the frontier: Vojtas Main Conjecture on Height Inequalities in Diophantine Approximation]] `verified` · w60
 - [[programs/vojtas-main-conjecture-on-height-inequalities-in-diophan/pm-058-formalize|Formalize Vojtas Main Conjecture on Height Inequalities in Diophantine Approximation in Lean 4]] `verifying` · w20
 - [[programs/vojtas-main-conjecture-on-height-inequalities-in-diophan/pm-058-frontier|Map barriers, subcases & attack frontier for Vojtas Main Conjecture on Height Inequalities in Diophantine Approximation]] `open` · w30
+- [[programs/vojtas-main-conjecture-on-height-inequalities-in-diophan/task_6ad46ae2a6cb94c5|Check the ramification term in a finite-cover Vojta transfer]] `verified` · w10
 
 <!-- agihome:end -->
 
